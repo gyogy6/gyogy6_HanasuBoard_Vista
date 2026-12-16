@@ -8,7 +8,7 @@
 
 - Firefox か Chrome で開く：<https://github.com/gyogy6/gyogy6_HanasuBoard_Vista/releases/latest/download/HanasuBoard-Vista.exe>
 - Internet Explorer では開けません。そのときは、ほかの PC でダウンロードし、USB メモリで渡してください。
-- 入れ方と使い方は [はじめに.html](はじめに.html)（印刷できます）。
+- 入れ方と使い方は [はじめに](はじめに.md)。印刷用は `はじめに.html`（ダウンロードしてブラウザで開く）。
 
 ## 入れ方（Vista の PC で 3 回の操作）
 
