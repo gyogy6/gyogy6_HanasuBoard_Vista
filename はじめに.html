@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>はなすボード（Windows Vista）はじめに</title>
+<style>
+body { margin: 0; padding: 24px; background: #f2efe8; color: #2a2d31; font-family: Meiryo, "MS UI Gothic", sans-serif; font-size: 18px; line-height: 1.75; }
+.wrap { max-width: 860px; margin: 0 auto; }
+h1 { font-size: 30px; margin: 0 0 4px; }
+h2 { font-size: 23px; margin: 32px 0 10px; padding-bottom: 4px; border-bottom: 3px solid #2a2d31; }
+h3 { font-size: 19px; margin: 20px 0 6px; }
+.lead { color: #565a60; margin: 0 0 16px; }
+ol.steps { padding-left: 0; list-style: none; counter-reset: s; }
+ol.steps li { counter-increment: s; position: relative; padding: 12px 14px 12px 60px; margin: 0 0 10px; background: #faf8f4; border: 2px solid #a9a59d; border-radius: 14px; }
+ol.steps li:before { content: counter(s); position: absolute; left: 14px; top: 12px; width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 17px; background: #2a2d31; color: #faf8f4; font-weight: bold; }
+.btn { display: inline-block; padding: 0 8px; border: 2px solid #2a2d31; border-radius: 6px; background: #fff; font-weight: bold; white-space: nowrap; }
+.note { background: #e6e2d9; border-radius: 12px; padding: 10px 14px; margin: 10px 0; font-size: 16px; }
+.warn { color: #9c4a33; font-weight: bold; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; background: #faf8f4; }
+th, td { border: 1px solid #a9a59d; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #e6e2d9; }
+code { font-family: Consolas, "MS Gothic", monospace; background: #fff; padding: 0 4px; border-radius: 4px; }
+@media print { body { background: #fff; padding: 0; font-size: 15px; } ol.steps li { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>はなすボード（Windows Vista）</h1>
+<p class="lead">耳が聞こえない人とお世話をする人が、1 台の PC で、インターネットなしで会話するためのアプリです。無料です。</p>
+
+<h2>A. 渡す人がすること（ほかの PC で、1 回だけ）</h2>
+<ol class="steps">
+  <li>USB メモリを PC に差します。</li>
+  <li>このフォルダにある <b>「はなすボード」</b>（アプリ）と <b>「はじめに」</b>（この説明）の 2 つを、USB メモリにコピーします。</li>
+  <li>USB メモリを、Vista の PC の持ち主に渡します。</li>
+</ol>
+<div class="note">インターネットからのダウンロードは使いません。Vista のブラウザは古く、今のダウンロードサイトを開けないことが多いためです。</div>
+
+<h2>A2. インターネットから入れるとき（USB メモリの代わり）</h2>
+<p>Vista の PC に <b>Firefox</b> か <b>Chrome</b> が入っているときだけ使えます。<span class="warn">Internet Explorer では開けません。</span></p>
+<ol class="steps">
+  <li>Firefox か Chrome を開き、上のアドレス欄に次を入れて <code>Enter</code> を押します。<br>
+    <code>https://github.com/gyogy6/gyogy6_HanasuBoard_Vista/releases/latest/download/HanasuBoard-Vista.exe</code></li>
+  <li>保存するか聞かれたら <span class="btn">ファイルを保存</span>（または <span class="btn">保存</span>）を押します。</li>
+  <li>保存した「HanasuBoard-Vista」をダブルクリックし、「セキュリティの警告」が出たら <span class="btn">実行</span> を押します。そのあとは下の B の 3 と同じです（<span class="btn">入れる</span> を押す）。</li>
+</ol>
+
+<h2>B. Vista の PC ですること（3 回の操作）</h2>
+<ol class="steps">
+  <li>USB メモリを差します。「自動再生」の画面が出たら <span class="btn">フォルダを開いてファイルを表示</span> を押します。<br>
+    <small>画面が出ないとき：<span class="btn">スタート</span> → <span class="btn">コンピュータ</span> → USB メモリ（「リムーバブル ディスク」など）をダブルクリック。</small></li>
+  <li>「はなすボード」（黒地に紫の猫と「HB」の絵）をダブルクリックします。<br>
+    <small>「セキュリティの警告」や「発行元を確認できません」と出たら <span class="btn">実行</span> を押します。</small></li>
+  <li>「この PC に入れますか」と出たら <span class="btn">入れる</span> を押します。アプリが開き直り、デスクトップに「はなすボード」ができます。<br>
+    ここで USB メモリを外してかまいません。</li>
+</ol>
+<p><b>次から：</b>デスクトップの「はなすボード」をダブルクリックして開きます。</p>
+<div class="note"><span class="btn">今回だけ使う</span> を押すと、PC に入れずにそのまま使えます。この場合、使い終わるまで USB メモリを外さないでください。</div>
+
+<h2>C. 使い方</h2>
+<h3>声で話す</h3>
+<ol class="steps">
+  <li><span class="btn">わたしが話す</span> か <span class="btn">あなたが話す</span> を押して、ふつうに話します。話した言葉が文字で出ます。</li>
+  <li>話し終わったら <span class="btn">■ 止める</span> を押します。</li>
+</ol>
+<h3>書いて伝える</h3>
+<p><span class="btn">書く</span> を押し、<span class="btn">文字</span>・<span class="btn">手書き</span>・<span class="btn">定型文</span> から選びます。文字と手書きは <span class="btn">見せる</span> で会話に出ます。定型文は押すとすぐ出ます。</p>
+<h3>そのほか</h3>
+<ul>
+  <li><span class="btn">設定</span>：文字の大きさ、画面（ひとつの画面／向かい合わせ）、会話を残す期間、会話をすべて消す。</li>
+  <li>キーボードの <code>Esc</code>：一つ前に戻る。文字を書いているときの <code>Ctrl</code> + <code>Enter</code>：見せる。</li>
+</ul>
+
+<h2>D. 声がうまく文字にならないとき</h2>
+<table>
+  <tr><th>こんなとき</th><th>すること</th></tr>
+  <tr><td>ボタンが「声は使えません」になっている</td><td>この PC に日本語の音声認識が入っていません。<span class="btn">書く</span> で会話できます。</td></tr>
+  <tr><td>「マイクを使えませんでした」と出る</td><td>マイクをつなぎます（ノート PC はマイク内蔵のことが多いです）。つないだら、もう一度 <span class="btn">話す</span> を押します。</td></tr>
+  <tr><td>間違った文字が多い</td><td><span class="btn">設定</span> → <span class="btn">Windows の音声認識の設定を開く</span> → 「マイクのセットアップ」と「音声トレーニング」を 1 回ずつ行います（10 分ほど）。PC が話す人の声に慣れて、聞き取りが良くなります。</td></tr>
+</table>
+
+<h2>E. 安心して使うために</h2>
+<ul>
+  <li>このアプリはインターネットにつながりません。声も文字も PC の外に出ません。</li>
+  <li>会話は、Windows のこのユーザーだけが読める形（暗号化）で、この PC の中に保存します。</li>
+  <li class="warn">Windows Vista は、Microsoft のセキュリティ更新が終わっています。この PC は、できるだけインターネットにつながずに使ってください。</li>
+</ul>
+
+<h2>F. PC から消すとき</h2>
+<ol class="steps">
+  <li>デスクトップの「はなすボード」を消します（右クリック → <span class="btn">削除</span>）。</li>
+  <li><span class="btn">スタート</span> の検索欄に <code>%LOCALAPPDATA%</code> と入れて <code>Enter</code> → 開いたフォルダの中の「HanasuBoard」フォルダを削除します。<span class="warn">会話の記録もすべて消え、元に戻せません。</span></li>
+</ol>
+</div>
+</body>
+</html>
